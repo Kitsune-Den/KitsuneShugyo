@@ -137,7 +137,7 @@ public class Shugyo_VersionAskPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] version check failed: " + ex);
+            KLog.Error("[KitsuneShugyo] version check failed: " + ex);
         }
     }
 }
@@ -217,7 +217,7 @@ public class ConsoleCmdShugyo : ConsoleCmdAbstract
         catch (Exception ex)
         {
             Out("shugyo failed: " + ex.Message);
-            Log.Error("[KitsuneShugyo] shugyo command failed: " + ex);
+            KLog.Error("[KitsuneShugyo] shugyo command failed: " + ex);
         }
     }
 
@@ -446,7 +446,7 @@ public class ConsoleCmdShugyoPractice : ConsoleCmdAbstract
         catch (Exception ex)
         {
             ConsoleCmdShugyo.Out("practice failed: " + ex.Message);
-            Log.Error("[KitsuneShugyo] practice command failed: " + ex);
+            KLog.Error("[KitsuneShugyo] practice command failed: " + ex);
         }
     }
 }

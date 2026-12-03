@@ -88,7 +88,7 @@ public class MinEventActionShugyoPlaced : MinEventActionTargetedBase
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] placed-block note failed: " + ex);
+            KLog.Error("[KitsuneShugyo] placed-block note failed: " + ex);
         }
     }
 }

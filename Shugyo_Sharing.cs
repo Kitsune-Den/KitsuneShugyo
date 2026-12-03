@@ -98,7 +98,7 @@ public class Shugyo_MagazineReadPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] magazine read failed: " + ex);
+            KLog.Error("[KitsuneShugyo] magazine read failed: " + ex);
             return true;
         }
     }
@@ -125,7 +125,7 @@ public class Shugyo_BookReadHeldPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] book check failed: " + ex);
+            KLog.Error("[KitsuneShugyo] book check failed: " + ex);
         }
     }
 
@@ -138,7 +138,7 @@ public class Shugyo_BookReadHeldPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] sharing a book failed: " + ex);
+            KLog.Error("[KitsuneShugyo] sharing a book failed: " + ex);
         }
     }
 }
@@ -157,7 +157,7 @@ public class Shugyo_BookReadInstantPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] book check failed: " + ex);
+            KLog.Error("[KitsuneShugyo] book check failed: " + ex);
         }
     }
 
@@ -170,7 +170,7 @@ public class Shugyo_BookReadInstantPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] sharing a book failed: " + ex);
+            KLog.Error("[KitsuneShugyo] sharing a book failed: " + ex);
         }
     }
 }
@@ -190,7 +190,7 @@ public class Shugyo_SeriesBonusLoginPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] series bonus check failed: " + ex);
+            KLog.Error("[KitsuneShugyo] series bonus check failed: " + ex);
         }
     }
 }
@@ -221,7 +221,7 @@ public class Shugyo_ServerInboxPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] handling a read report failed: " + ex);
+            KLog.Error("[KitsuneShugyo] handling a read report failed: " + ex);
         }
         return false;
     }
@@ -249,7 +249,7 @@ public class Shugyo_ClientInboxPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] applying a shared read failed: " + ex);
+            KLog.Error("[KitsuneShugyo] applying a shared read failed: " + ex);
         }
         return false;
     }

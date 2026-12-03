@@ -350,7 +350,7 @@ public class Shugyo_BuffsXmlPacePatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] applying " + Shugyo_Settings.FileName + " to buffs.xml failed: " + ex);
+            KLog.Error("[KitsuneShugyo] applying " + Shugyo_Settings.FileName + " to buffs.xml failed: " + ex);
         }
     }
 }

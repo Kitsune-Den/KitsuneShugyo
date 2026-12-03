@@ -54,7 +54,7 @@ public class Shugyo_SkillPointRatePatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] skill point rate failed: " + ex);
+            KLog.Error("[KitsuneShugyo] skill point rate failed: " + ex);
         }
     }
 
