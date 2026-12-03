@@ -240,7 +240,7 @@ public class MinEventActionShugyoSkill : MinEventActionTargetedBase
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] skill practice failed: " + ex);
+            KLog.Error("[KitsuneShugyo] skill practice failed: " + ex);
         }
     }
 
@@ -314,7 +314,7 @@ public class Shugyo_MigrationPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] carrying over Learned Skills progress failed: " + ex);
+            KLog.Error("[KitsuneShugyo] carrying over Learned Skills progress failed: " + ex);
         }
     }
 

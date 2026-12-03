@@ -264,7 +264,7 @@ public class MinEventActionShugyoPractice : MinEventActionTargetedBase
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] attribute practice failed: " + ex);
+            KLog.Error("[KitsuneShugyo] attribute practice failed: " + ex);
         }
     }
 
@@ -331,7 +331,7 @@ public class Shugyo_AttributeBuyPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] attribute buy block failed: " + ex);
+            KLog.Error("[KitsuneShugyo] attribute buy block failed: " + ex);
         }
         return false;
     }
@@ -353,7 +353,7 @@ public class Shugyo_AttributeBuyPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] attribute buy meter failed: " + ex);
+            KLog.Error("[KitsuneShugyo] attribute buy meter failed: " + ex);
         }
     }
 }
@@ -408,7 +408,7 @@ public class Shugyo_SneakHitPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] sneak practice failed: " + ex);
+            KLog.Error("[KitsuneShugyo] sneak practice failed: " + ex);
         }
     }
 }
@@ -441,7 +441,7 @@ public class Shugyo_HeadshotKillPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] headshot practice failed: " + ex);
+            KLog.Error("[KitsuneShugyo] headshot practice failed: " + ex);
         }
     }
 }
@@ -519,7 +519,7 @@ public static class Shugyo_TradePractice
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] trade practice failed: " + ex);
+            KLog.Error("[KitsuneShugyo] trade practice failed: " + ex);
         }
     }
 }

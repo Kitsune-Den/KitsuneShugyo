@@ -80,7 +80,7 @@ public class KitsuneShugyoInit : IModApi
         {
             if (ModManager.ModLoaded(other))
             {
-                Log.Error("[KitsuneShugyo] " + other + " is installed. Kitsune Shugyo replaces it: remove the "
+                KLog.Error("[KitsuneShugyo] " + other + " is installed. Kitsune Shugyo replaces it: remove the "
                     + other + " folder from Mods on the server and every client. Kitsune Shugyo is NOT running.");
                 Shugyo_ConflictNotice.Show(other);
                 return;
@@ -123,7 +123,7 @@ public class Shugyo_GiveExpCraftPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] craft-to-learn (workstation) failed: " + ex);
+            KLog.Error("[KitsuneShugyo] craft-to-learn (workstation) failed: " + ex);
         }
     }
 }
@@ -151,7 +151,7 @@ public class Shugyo_RecipeStackCraftPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] craft-to-learn (backpack) failed: " + ex);
+            KLog.Error("[KitsuneShugyo] craft-to-learn (backpack) failed: " + ex);
         }
     }
 }
@@ -174,7 +174,7 @@ public class Shugyo_VehicleRepairPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] repair-to-learn failed: " + ex);
+            KLog.Error("[KitsuneShugyo] repair-to-learn failed: " + ex);
         }
     }
 }
@@ -204,7 +204,7 @@ public class Shugyo_WireToolPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] wire-to-learn failed: " + ex);
+            KLog.Error("[KitsuneShugyo] wire-to-learn failed: " + ex);
         }
     }
 }
@@ -227,7 +227,7 @@ public class Shugyo_LootOpenPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] loot-to-learn failed: " + ex);
+            KLog.Error("[KitsuneShugyo] loot-to-learn failed: " + ex);
         }
     }
 }
@@ -256,7 +256,7 @@ public class Shugyo_RoboticsKillPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] robotics kill-to-learn failed: " + ex);
+            KLog.Error("[KitsuneShugyo] robotics kill-to-learn failed: " + ex);
         }
     }
 }

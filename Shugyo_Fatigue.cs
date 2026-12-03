@@ -143,7 +143,7 @@ public class MinEventActionShugyoRest : MinEventActionTargetedBase
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneShugyo] fatigue rest failed: " + ex);
+            KLog.Error("[KitsuneShugyo] fatigue rest failed: " + ex);
         }
     }
 }
